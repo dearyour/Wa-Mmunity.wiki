@@ -50,7 +50,8 @@
 
 ![image](https://user-images.githubusercontent.com/52556956/162584462-f1df5ba8-9596-4b60-9fe6-c9e18484ff22.png)
 
-와인 리뷰를 남기면 실제 평점에 반영되고 최근 리뷰수도 카운트가 증가한다.
+- 와인 리뷰를 남기면 실제 평점에 반영되고 최근 리뷰수도 카운트가 증가한다.
+
 ![image](https://user-images.githubusercontent.com/52556956/162584522-574b949a-def9-4c7f-b8a4-299a87258129.png)
 
 ![image](https://user-images.githubusercontent.com/52556956/162584557-31d9210e-c162-47f8-93ff-54d6a6f7acf9.png)
