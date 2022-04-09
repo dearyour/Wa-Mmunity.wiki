@@ -10,7 +10,7 @@
 - 김명섭 : 로그인,회원가입 페이지 , 마이페이지 
 - 김용희 : 메인페이지, 와인 검색페이지, 와인 상세페이지, 와뮤 게시판, 상태관리 
 - 정원식 : 백엔드API, 시큐리티, 토큰설정
-- 이민정 : 백엔드API, CI,CD 
+- 이민정 : 백엔드API, CI/CD, Server
 
 ## 로그인
 ![image](https://user-images.githubusercontent.com/52556956/162584234-80312d26-e543-4c8c-93b8-25bcee8f6e02.png)
