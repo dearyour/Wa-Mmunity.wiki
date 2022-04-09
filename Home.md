@@ -50,6 +50,10 @@
 
 ![image](https://user-images.githubusercontent.com/52556956/162584462-f1df5ba8-9596-4b60-9fe6-c9e18484ff22.png)
 
+- 와인 정보 안내
+
+![image](https://user-images.githubusercontent.com/52556956/162584796-09f3a8e5-3cca-43c2-9d56-f7c20d48c996.png)
+
 - 와인 리뷰를 남기면 실제 평점에 반영되고 최근 리뷰수도 카운트가 증가한다.
 
 ![image](https://user-images.githubusercontent.com/52556956/162584522-574b949a-def9-4c7f-b8a4-299a87258129.png)
