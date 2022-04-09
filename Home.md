@@ -12,27 +12,30 @@
 - 정원식 : 백엔드API, 시큐리티, 토큰설정
 - 이민정 : 백엔드API, CI,CD 
 
+## 로그인
+![image](https://user-images.githubusercontent.com/52556956/162584234-80312d26-e543-4c8c-93b8-25bcee8f6e02.png)
+
+
 ## 메인 페이지
 
-![image](https://user-images.githubusercontent.com/52556956/161889489-051d35e3-da3f-4d9d-ad6f-b95473fcbdaa.png)
+![image](https://user-images.githubusercontent.com/52556956/162584281-8cc11d87-d421-4dd5-b884-0035e66c4c79.png)
+
 
 ## 와인 리스트 필터,검색,정렬 페이지
 
 - 와인전체 정보가 담긴 API 호출을 단 한번만 받은 후 순수하게 프론트에서만 필터,검색,정렬
 - 필터 검색 정렬 API를 백엔드 분들이 만들어 주셨으나 API호출이 많을수록 성능에 무리가 생기므로 필터 API를 사용하지 않고 프론트단에서만 필터,검색,정렬을 사용
 
-![image](https://user-images.githubusercontent.com/52556956/161393601-f79c738f-446b-418d-be8f-6f967d6a2f02.png)
+![image](https://user-images.githubusercontent.com/52556956/162584324-ea5a3e15-5b48-4f39-9be8-e836756bc3ca.png)
 
 ## 다중 필터 검색 적용 후 
 
 - 검색시 대소문자 상관없음
 - 조건 선택, 키 입력 할때마다 바로 실시간 렌더링
 
-![image](https://user-images.githubusercontent.com/52556956/161782922-b1c1efa5-2b66-48d9-87d6-eb2527aefd2f.png)
+![image](https://user-images.githubusercontent.com/52556956/162584390-3b0869c4-661b-4249-838f-cf2f097a6414.png)
 
-![image](https://user-images.githubusercontent.com/52556956/161754968-1e4dbe1d-f8fe-473c-967c-0eeaf6903dc6.png)
-
-![image](https://user-images.githubusercontent.com/52556956/161782224-5469b3b9-df91-41b9-9446-da2d9fab846e.png)
+![image](https://user-images.githubusercontent.com/52556956/162584422-3d7956f5-0b4a-4e1a-b362-5824622fa224.png)
 
 
 ## 무한스크롤링, 
@@ -41,17 +44,30 @@
 - 처음에 5개 렌더링 하고 그 후 스크롤이 일정 부분 내려왔을때 와인카드를 5개씩 추가적으로 렌더링되게 설정 
 - 스크롤이 생겼을 부터 up버튼 생성
 
-![image](https://user-images.githubusercontent.com/52556956/161755561-90764d9f-ebd5-44c7-97dd-49ae2f76d2ad.png)
+![image](https://user-images.githubusercontent.com/52556956/162584438-bbb7c8a5-1795-4d21-8ba2-ea63fa2dcfff.png)
 
 ## 와인 상세 페이지
 
-![image](https://user-images.githubusercontent.com/52556956/161445551-7f9d1a80-8c70-4998-b409-aceff75684b6.png)
+![image](https://user-images.githubusercontent.com/52556956/162584462-f1df5ba8-9596-4b60-9fe6-c9e18484ff22.png)
 
-![image](https://user-images.githubusercontent.com/52556956/161445625-3f47c5e8-5e7d-4dac-b4d3-e3939e08ae16.png)
+와인 리뷰를 남기면 실제 평점에 반영되고 최근 리뷰수도 카운트가 증가한다.
+![image](https://user-images.githubusercontent.com/52556956/162584522-574b949a-def9-4c7f-b8a4-299a87258129.png)
 
-![image](https://user-images.githubusercontent.com/52556956/161646295-9215bcb0-c64a-4593-8414-60e10c693fc9.png)
+![image](https://user-images.githubusercontent.com/52556956/162584557-31d9210e-c162-47f8-93ff-54d6a6f7acf9.png)
 
-![image](https://user-images.githubusercontent.com/52556956/161644303-f5eacb67-ce83-4a9a-845f-8b41409691c3.png)
+## 와인 추천 
+![image](https://user-images.githubusercontent.com/52556956/162584633-f555b41d-5985-4cad-a37b-633200557bc9.png)
+
+![image](https://user-images.githubusercontent.com/52556956/162584644-3742d86c-5b99-4e8e-b81a-4cfa90655c81.png)
+
+![image](https://user-images.githubusercontent.com/52556956/162584657-6f9cf2ca-8757-4c10-af47-da6d014d073a.png)
+
+## 와뮤 게시판
+우측 가장 많은 리뷰순 7개 나열 
+![image](https://user-images.githubusercontent.com/52556956/162584579-7af301c9-f3da-424c-a519-b2725a039ce0.png)
+
+![image](https://user-images.githubusercontent.com/52556956/162584591-a960cae3-c40a-4549-a11f-932adffe1b5f.png)
+
 
 
 ```js
