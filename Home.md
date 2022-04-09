@@ -64,7 +64,9 @@
 ![image](https://user-images.githubusercontent.com/52556956/162584657-6f9cf2ca-8757-4c10-af47-da6d014d073a.png)
 
 ## 와뮤 게시판
-우측 가장 많은 리뷰순 7개 나열 
+
+- 우측 가장 많은 리뷰순 7개 나열 
+
 ![image](https://user-images.githubusercontent.com/52556956/162584579-7af301c9-f3da-424c-a519-b2725a039ce0.png)
 
 ![image](https://user-images.githubusercontent.com/52556956/162584591-a960cae3-c40a-4549-a11f-932adffe1b5f.png)
