@@ -1,6 +1,6 @@
 # 특화 PJT - 빅데이터(추천)
 
-![image](https://user-images.githubusercontent.com/52556956/161884198-f07b88d7-0eb1-4206-ab5a-4fbe473193e0.png)
+![image](https://user-images.githubusercontent.com/52556956/162584677-8f163d81-777a-46c9-89bf-44b6c36e01c2.png)
 
 - 로컬 확인용 스웨거 https://localhost:8080/swagger-ui/index.html#/
 
