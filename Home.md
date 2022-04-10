@@ -4,7 +4,7 @@
 
 - 로컬 확인용 스웨거 https://localhost:8080/swagger-ui/index.html#/
 
-### 팀원
+### 팀원 
 
 - 강동원 : 와인 설문, 추천 페이지, WineData 분석 ,Flask
 - 김명섭 : 로그인,회원가입 페이지 , 마이페이지 
